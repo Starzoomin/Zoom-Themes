@@ -91,7 +91,7 @@ The jar ends up in `build/libs/`.
 
 - Based on **Tide UI Essentials** and **Tide PvP Essentials** by the author.
 - AppleSkin's saturation sheet layout from [AppleSkin](https://github.com/squeek502/AppleSkin) (public domain); the outlines are redrawn per theme.
-- Idea, design direction and testing by the author. The code and theme art were made with the help of AI (Claude).
+- Idea, design and testing by Starzoom.
 
 ## License
 
