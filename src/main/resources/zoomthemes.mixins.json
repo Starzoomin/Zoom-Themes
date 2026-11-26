@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.zoomthemes.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ExperienceLevelMixin", "PackRepositoryMixin", "ContainerContentsMixin"],
+  "injectors": {"defaultRequire": 1}
+}

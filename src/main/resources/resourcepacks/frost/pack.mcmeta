@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Frost - Cracked ice and drifting snowflakes",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
+}

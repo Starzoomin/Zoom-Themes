@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Amethyst - A geode lined with amethyst crystals",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
+}

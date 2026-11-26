@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Honey - Golden honeycomb, like a beehive",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
+}

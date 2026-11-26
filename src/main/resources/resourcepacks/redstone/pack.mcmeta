@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Redstone - Glowing redstone dust circuits",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
+}

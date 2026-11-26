@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Toxic Slime - Glowing lime slime, bubbles and drips",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
+}

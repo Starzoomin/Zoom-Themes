@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Crimson Nether - Crimson fungus, weeping vines and spores",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
+}

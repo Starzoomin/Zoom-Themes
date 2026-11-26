@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Emerald - Cut emerald facets and sparkles",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      97,
+      1
+    ]
+  }
+}
