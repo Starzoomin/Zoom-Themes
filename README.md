@@ -17,7 +17,7 @@ Screens, HUD, tooltips and PvP items all change together, and you can switch any
 | 🟠 Orange | **Lava** (flowing molten rivers) · **Sunset** (striped setting sun, cloud streaks) · **Autumn** (falling maple leaves) |
 | 🟡 Yellow | **Honey** (honeycomb) · **Sunlight** (golden rays, drifting dust) · **Lightning** (storm clouds, scattered bolts, rain) |
 | 🟢 Green | **Forest** (branches, leaves, fireflies) · **Emerald** (cut-gem facets, sparkles) · **Toxic Slime** (drips, bubbles) |
-| 🩵 Light Blue | **Tide** (the original) · **Frost** (ice cracks, snowflakes) · **Sky** (fluffy clouds, birds) |
+| 🩵 Light Blue | **Tide** (the original) · **Frost** (frost ferns, snowflakes, navy and ice blue) · **Sky** (fluffy clouds, birds) |
 | 🔵 Indigo | **Deep Ocean** (light rays, bubbles) · **Midnight** (crescent moon, stars) · **Ender** (the End's void, ender particles) |
 | 🟣 Violet | **Galaxy** (nebula, stars) · **Amethyst** (geode facets, crystal clusters) · **Enchanted** (glowing runes) |
 
@@ -61,7 +61,7 @@ All settings live in `config/zoom-themes.json`.
 
 ## Installation
 
-1. Download `Zoom-Themes-1.0.0.jar` from the [Releases page](../../releases/latest).
+1. Download `Zoom-Themes-1.0.1.jar` from the [Releases page](../../releases/latest).
 2. Put it in your `mods` folder with Fabric API.
 3. Start the game, open **Mod Menu → Zoom Themes**, and pick a theme.
 
