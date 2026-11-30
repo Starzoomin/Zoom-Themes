@@ -61,7 +61,7 @@ All settings live in `config/zoom-themes.json`.
 
 ## Installation
 
-1. Download `Zoom-Themes-1.0.2.jar` from the [Releases page](../../releases/latest).
+1. Download `Zoom-Themes-1.0.3.jar` from the [Releases page](../../releases/latest).
 2. Put it in your `mods` folder with Fabric API.
 3. Start the game, open **Mod Menu → Zoom Themes**, and pick a theme.
 
