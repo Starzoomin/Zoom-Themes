@@ -31,7 +31,7 @@ Screens, HUD, tooltips and PvP items all change together, and you can switch any
 - **Buttons and sliders** in the theme's colours.
 - **XP level number** in the theme's colour (works with VanillaHUD too).
 - **AppleSkin support**: the saturation outlines follow the shape of the theme's hunger icon, and the flashing "how much this food restores" preview uses the themed icons.
-- **PvP items**: the mace, golden apple, golden carrot, enchanted golden apple, totem, bow, crossbow, trident, rocket, end crystal and the diamond and netherite tools and spears are recoloured to match. Golden food stays gold; netherite only gets a faint hint of colour; diamond stays blue in warm themes.
+- **PvP items**: the mace, golden apple, golden carrot, enchanted golden apple, totem, bow, crossbow, trident, rocket, end crystal and the diamond and netherite tools and spears are recoloured to match. Golden food stays gold; netherite stays dark but takes on the theme colour; diamond stays blue in warm themes.
 
 ## Settings
 
@@ -61,7 +61,7 @@ All settings live in `config/zoom-themes.json`.
 
 ## Installation
 
-1. Download `Zoom-Themes-1.0.1.jar` from the [Releases page](../../releases/latest).
+1. Download `Zoom-Themes-1.0.2.jar` from the [Releases page](../../releases/latest).
 2. Put it in your `mods` folder with Fabric API.
 3. Start the game, open **Mod Menu → Zoom Themes**, and pick a theme.
 
