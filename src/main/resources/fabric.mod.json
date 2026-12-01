@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "id": "zoomthemes",
+  "id": "frostthemes",
   "version": "${version}",
-  "name": "Zoom Themes",
-  "description": "21 UI themes in one mod, three for every colour of the rainbow: screens, HUD, tooltips and PvP items. Pick one in Mod Menu -> Zoom Themes; every part and item can be switched back to vanilla.",
-  "icon": "assets/zoomthemes/icon.png",
+  "name": "Frost Themes",
+  "description": "21 UI themes in one mod, three for every colour of the rainbow: screens, HUD, tooltips and PvP items. Pick one in Mod Menu -> Frost Themes; every part and item can be switched back to vanilla.",
+  "icon": "assets/frostthemes/icon.png",
   "environment": "client",
-  "mixins": ["zoomthemes.mixins.json"],
+  "mixins": ["frostthemes.mixins.json"],
   "entrypoints": {
-    "client": ["dev.zoomthemes.client.ZoomThemes"],
-    "modmenu": ["dev.zoomthemes.client.ModMenuIntegration"]
+    "client": ["dev.frostthemes.client.FrostThemes"],
+    "modmenu": ["dev.frostthemes.client.ModMenuIntegration"]
   },
   "depends": {"fabricloader": ">=0.20.1", "fabric-api": "*", "minecraft": "${minecraft}", "java": ">=25"},
   "suggests": {"modmenu": "*"}

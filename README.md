@@ -1,4 +1,4 @@
-# Zoom Themes
+# Frost Themes
 
 **21 hand-tuned UI themes in one mod: three for every colour of the rainbow.**
 Screens, HUD, tooltips and PvP items all change together, and you can switch any part (or any single item) back to vanilla.
@@ -31,11 +31,11 @@ Screens, HUD, tooltips and PvP items all change together, and you can switch any
 - **Buttons and sliders** in the theme's colours.
 - **XP level number** in the theme's colour (works with VanillaHUD too).
 - **AppleSkin support**: the saturation outlines follow the shape of the theme's hunger icon, and the flashing "how much this food restores" preview uses the themed icons.
-- **PvP items**: the mace, golden apple, golden carrot, enchanted golden apple, totem, bow, crossbow, trident, rocket, end crystal and the diamond and netherite tools and spears are recoloured to match. Golden food stays gold; netherite stays dark but takes on the theme colour; diamond stays blue in warm themes.
+- **PvP items**: the mace, golden apple, golden carrot, enchanted golden apple, totem, bow, crossbow, trident, rocket, end crystal, elytra (and Wing-Lytra's wing item) and the diamond and netherite tools and spears are recoloured to match. Golden food stays gold; netherite stays dark but takes on the theme colour; diamond stays blue in warm themes.
 
 ## Settings
 
-Open **Mod Menu → Zoom Themes**.
+Open **Mod Menu → Frost Themes**.
 
 - **Theme picker**: colour tabs on the left, that colour's three themes on the right. Click a card and the game switches instantly. **Off** returns to plain Minecraft.
 - **Settings…**: switch any part between *Themed* and *Vanilla*: screen backgrounds, buttons, tooltips, hotbar, hearts, hunger bar, armour bar, XP bar, items. Also:
@@ -46,7 +46,7 @@ Open **Mod Menu → Zoom Themes**.
 - **Items…**: every themed item with the texture it uses right now. Click one to pick its texture from **any** theme, or vanilla, all shown side by side. Mix and match, e.g. Lightning's sword with Fire's mace.
   - **Presets…**: save your whole item setup under a name and load it back with one click.
 
-All settings live in `config/zoom-themes.json`.
+All settings live in `config/frost-themes.json`.
 
 ## Requirements
 
@@ -61,19 +61,19 @@ All settings live in `config/zoom-themes.json`.
 
 ## Installation
 
-1. Download `Zoom-Themes-1.0.3.jar` from the [Releases page](../../releases/latest).
+1. Download `Frost-Themes-1.1.0.jar` from the [Releases page](../../releases/latest).
 2. Put it in your `mods` folder with Fabric API.
-3. Start the game, open **Mod Menu → Zoom Themes**, and pick a theme.
+3. Start the game, open **Mod Menu → Frost Themes**, and pick a theme.
 
 You don't need the separate *Tide UI* or *Tide PvP* resource packs: everything is inside the mod. When you pick a theme, any of those loose zips you have enabled are switched off, so they can't show through a part you've set to vanilla.
 
 ## How it works
 
-Zoom Themes adds one resource pack, **Zoom Themes**, that is always on and always at the top of your pack list. Every time resources load it serves the chosen theme's files from inside the mod, leaving out any part or item you've switched to vanilla, and taking each swapped item from the theme you picked for it. Changing a theme or a setting is just a resource reload.
+Frost Themes adds one resource pack, **Frost Themes**, that is always on and always at the top of your pack list. Every time resources load it serves the chosen theme's files from inside the mod, leaving out any part or item you've switched to vanilla, and taking each swapped item from the theme you picked for it. Changing a theme or a setting is just a resource reload.
 
 ## Compatibility
 
-- **Fresh Animations, Vanilla Tweaks and other resource packs**: work as usual; Zoom Themes only replaces the UI, HUD, tooltip and PvP item textures.
+- **Fresh Animations, Vanilla Tweaks and other resource packs**: work as usual; Frost Themes only replaces the UI, HUD, tooltip and PvP item textures.
 - **VanillaHUD (OneConfig)**: leave its XP level colour on white so the theme colour shows through.
 - **AppleSkin**: supported (see above).
 
