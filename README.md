@@ -35,16 +35,18 @@ Screens, HUD, tooltips and PvP items all change together, and you can switch any
 
 ## Settings
 
-Open **Mod Menu → Frost Themes**.
+Open **Mod Menu → Frost Themes**: one glass panel with a sidebar.
 
-- **Theme picker**: colour tabs on the left, that colour's three themes on the right. Click a card and the game switches instantly. **Off** returns to plain Minecraft.
-- **Settings…**: switch any part between *Themed* and *Vanilla*: screen backgrounds, buttons, tooltips, hotbar, hearts, hunger bar, armour bar, XP bar, items. Also:
+- **Themes**: every theme, grouped by colour, as cards with its icon. Click one and the game switches instantly. **Off** returns to plain Minecraft.
+- **Parts**: switch any part between *Themed* and *Vanilla*: screen backgrounds, buttons, tooltips, hotbar, hearts, hunger bar, armour bar, XP bar, items. Also:
   - *XP number in theme colour*: on/off
   - *Hide container contents list*: hides the "1 x Item … and 18 more" text under shulker boxes (handy with a shulker preview mod)
-  - *Mace style*: **Regular** (soft pastel tones), **Subtle** (close to a plain mace, just a faint tint) or **Vivid** (the theme's rich, full colour)
-  - *Crystal style*: the same three choices for the end crystal, both the item and the placed crystal
-- **Items…**: every themed item with the texture it uses right now. Click one to pick its texture from **any** theme, or vanilla, all shown side by side. Mix and match, e.g. Lightning's sword with Fire's mace.
-  - **Presets…**: save your whole item setup under a name and load it back with one click.
+- **Items**: every themed item with the texture it uses right now. Click one to pick its texture from **any** theme, or vanilla, all shown side by side. Mix and match, e.g. Lightning's sword with Fire's mace.
+  - *Mace style* and *End crystal style*: **Regular** (soft pastel tones), **Subtle** (close to plain, just a faint tint) or **Vivid** (the theme's rich, full colour)
+- **Presets**: save your whole item setup under a name and load it back with one click.
+- **Looks**: the panel's own colour (matches your theme by default, or pick one), style (glass, solid or clear), size, sounds and animations.
+
+Part and item changes are applied with one quick reload when you press **Apply changes** or close the panel.
 
 All settings live in `config/frost-themes.json`.
 
@@ -61,7 +63,7 @@ All settings live in `config/frost-themes.json`.
 
 ## Installation
 
-1. Download `Frost-Themes-1.1.0.jar` from the [Releases page](../../releases/latest).
+1. Download `Frost-Themes-1.2.0.jar` from the [Releases page](../../releases/latest).
 2. Put it in your `mods` folder with Fabric API.
 3. Start the game, open **Mod Menu → Frost Themes**, and pick a theme.
 

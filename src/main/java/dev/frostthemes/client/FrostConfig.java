@@ -57,6 +57,18 @@ public final class FrostConfig {
     public boolean xpColor = true;
     /** Hide vanilla's "1 x Item ... and 18 more" list under shulker boxes and other containers. */
     public boolean hideContainerContents = true;
+
+    // ---- The settings screen itself (Looks page)
+    /** UI colour: theme (match the active theme), frost, rose, mint, amber, lavender, coral or mono. */
+    public String uiAccent = "theme";
+    /** glass (see-through), solid or clear (very see-through). */
+    public String uiStyle = "glass";
+    /** small (one GUI step smaller) or normal. */
+    public String uiSize = "small";
+    public boolean uiSounds = true;
+    public float uiVolume = 1.0f;
+    /** Smooth scrolling, sliding pages and switches. */
+    public boolean uiAnimations = true;
     /** Old on/off for the vivid mace; moved into maceStyle on load. */
     public Boolean vividMace = null;
     /** Mace look: "regular" (pastel), "subtle" (near-plain with a faint tint) or "vivid" (the theme's full colour). */
