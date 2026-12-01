@@ -44,7 +44,7 @@ Open **Mod Menu → Frost Themes**: one glass panel with a sidebar.
 - **Items**: every themed item with the texture it uses right now. Click one to pick its texture from **any** theme, or vanilla, all shown side by side. Mix and match, e.g. Lightning's sword with Fire's mace.
   - *Mace style* and *End crystal style*: **Regular** (soft pastel tones), **Subtle** (close to plain, just a faint tint) or **Vivid** (the theme's rich, full colour)
 - **Presets**: save your whole item setup under a name and load it back with one click.
-- **Looks**: the panel's own colour (matches your theme by default, or pick one), style (glass, solid or clear), size, sounds and animations.
+- **Looks**: the panel's own colour (matches your theme by default, or pick one), style (glass, solid or clear), what shows behind it (the game clearly, dimmed or blurred), size, sound set (Frost, Crystal, Bubbly, Pling, Soft or Classic), volume and animations.
 
 Part and item changes are applied with one quick reload when you press **Apply changes** or close the panel.
 
@@ -63,7 +63,7 @@ All settings live in `config/frost-themes.json`.
 
 ## Installation
 
-1. Download `Frost-Themes-1.2.0.jar` from the [Releases page](../../releases/latest).
+1. Download `Frost-Themes-1.2.1.jar` from the [Releases page](../../releases/latest).
 2. Put it in your `mods` folder with Fabric API.
 3. Start the game, open **Mod Menu → Frost Themes**, and pick a theme.
 
