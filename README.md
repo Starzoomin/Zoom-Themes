@@ -63,7 +63,7 @@ All settings live in `config/frost-themes.json`.
 
 ## Installation
 
-1. Download `Frost-Themes-1.2.2.jar` from the [Releases page](../../releases/latest).
+1. Download `Frost-Themes-1.2.3.jar` from the [Releases page](../../releases/latest).
 2. Put it in your `mods` folder with Fabric API.
 3. Start the game, open **Mod Menu → Frost Themes**, and pick a theme.
 

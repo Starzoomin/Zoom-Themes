@@ -22,7 +22,38 @@ import net.minecraft.network.chat.Component;
  */
 abstract class PanelScreen extends Screen {
     protected float s = 1f;
+    /** Scale for small text (see init); 1 = same as normal text. */
+    protected float small = 1f;
     protected int vw, vh;
+
+    /**
+     * Small text, word-wrapped to maxW (in normal text units) over at most maxLines lines; the last line is cut with
+     * ".." if the text still doesn't fit. Returns the height used.
+     */
+    protected int smallText(net.minecraft.client.gui.GuiGraphicsExtractor g, String text, int x, int y, int maxW, int maxLines, int color) {
+        float k = small;
+        int lineW = (int) (maxW / k);
+        java.util.List<String> lines = new java.util.ArrayList<>();
+        StringBuilder cur = new StringBuilder();
+        for (String word : text.split(" ")) {
+            String test = cur.length() == 0 ? word : cur + " " + word;
+            if (this.font.width(test) <= lineW || cur.length() == 0) { cur.setLength(0); cur.append(test); }
+            else { lines.add(cur.toString()); cur.setLength(0); cur.append(word); }
+        }
+        if (cur.length() > 0) lines.add(cur.toString());
+        if (lines.size() > maxLines) {
+            String rest = String.join(" ", lines.subList(maxLines - 1, lines.size()));
+            lines = new java.util.ArrayList<>(lines.subList(0, maxLines - 1));
+            lines.add(rest);
+        }
+        int lh = Math.round(9 * k);
+        g.pose().pushMatrix();
+        g.pose().translate(x, y);
+        g.pose().scale(k, k);
+        for (int i = 0; i < lines.size(); i++) g.text(this.font, Ui.fit(this.font, lines.get(i), lineW), 0, i * 9, color, false);
+        g.pose().popMatrix();
+        return lines.size() * lh;
+    }
     private long lastFrame;
 
     protected PanelScreen(Component title) { super(title); }
@@ -31,6 +62,10 @@ abstract class PanelScreen extends Screen {
     protected final void init() {
         int gs = this.minecraft.getWindow().getGuiScale();
         s = gs >= 3 && smallUi() ? (gs - 1f) / gs : 1f;
+        // Small text: one pixel step below normal text, chosen so font pixels still land on whole screen pixels
+        // (e.g. drawn at 3px per font pixel -> small text at 2px). At the very smallest scale it stays normal size.
+        int eff = Math.max(1, Math.round(gs * s));
+        small = eff >= 2 ? (eff - 1f) / eff : 1f;
         applyLook();
         vw = (int) (this.width / s);
         vh = (int) (this.height / s);

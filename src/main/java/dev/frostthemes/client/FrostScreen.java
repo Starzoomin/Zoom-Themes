@@ -493,10 +493,10 @@ public final class FrostScreen extends PanelScreen {
             Ui.glass(g, sx(), sy(), w, h, on ? Ui.SELECTED : (hover ? Ui.CARD_HOVER : Ui.CARD), on ? col : (hover ? Ui.ACCENT_DIM : Ui.LINE));
             g.blit(RenderPipelines.GUI_TEXTURED, t.icon(), sx() + 6, sy() + 8, 0, 0, 32, 32, 128, 128, 128, 128);
             int tx = sx() + 44, tw = w - 50;
-            g.text(font, Ui.fit(font, t.name(), tw), tx, sy() + 9, Ui.TEXT, false);
-            g.text(font, Ui.fit(font, t.tagline(), tw), tx, sy() + 21, Ui.MUTED, false);
-            if (on) g.text(font, "ON", tx, sy() + 33, col, false);
-            else g.fill(tx, sy() + 36, tx + Math.min(tw, 20), sy() + 38, col);
+            g.text(font, Ui.fit(font, t.name(), tw), tx, sy() + 6, Ui.TEXT, false);
+            smallText(g, t.tagline(), tx, sy() + 17, tw, 2, Ui.MUTED);     // smaller text, wraps onto two lines
+            if (on) g.text(font, "ON", tx, sy() + 36, col, false);
+            else g.fill(tx, sy() + 39, tx + Math.min(tw, 20), sy() + 41, col);
         }
         @Override void click(double mx, double my) {
             if (t.equals(ThemeSwitcher.current())) return;
