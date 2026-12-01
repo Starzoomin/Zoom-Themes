@@ -43,7 +43,7 @@ public final class FrostThemes implements ClientModInitializer {
             new Theme(GREEN, "forest", "Forest", "Leaves and fireflies", 0xFF46A048, 0x7CE07A),
             new Theme(GREEN, "emerald", "Emerald", "Gem facets and sparkles", 0xFF5EE88A, 0x5EE88A),
             new Theme(GREEN, "slime", "Toxic Slime", "Bubbles and drips", 0xFFA8F050, 0xA8F050),
-            new Theme(LIGHT_BLUE, "tide", "Tide", "The original light blue", 0xFF3FB8E0, 0x89D0E5),
+            new Theme(LIGHT_BLUE, "tide", "Tide", "Light blue waves", 0xFF3FB8E0, 0x89D0E5),
             new Theme(LIGHT_BLUE, "frost", "Frost", "Frost ferns and snowflakes", 0xFFA8D4F0, 0xA8D4F0),
             new Theme(LIGHT_BLUE, "sky", "Sky", "Soft drifting clouds", 0xFF96C8EC, 0x96C8EC),
             new Theme(INDIGO, "ocean", "Deep Ocean", "Light rays and bubbles", 0xFF4460D0, 0x7A8CFF),

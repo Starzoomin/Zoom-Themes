@@ -17,14 +17,14 @@ Screens, HUD, tooltips and PvP items all change together, and you can switch any
 | 🟠 Orange | **Lava** (flowing molten rivers) · **Sunset** (striped setting sun, cloud streaks) · **Autumn** (falling maple leaves) |
 | 🟡 Yellow | **Honey** (honeycomb) · **Sunlight** (golden rays, drifting dust) · **Lightning** (storm clouds, scattered bolts, rain) |
 | 🟢 Green | **Forest** (branches, leaves, fireflies) · **Emerald** (cut-gem facets, sparkles) · **Toxic Slime** (drips, bubbles) |
-| 🩵 Light Blue | **Tide** (the original) · **Frost** (frost ferns, snowflakes, navy and ice blue) · **Sky** (fluffy clouds, birds) |
+| 🩵 Light Blue | **Tide** (light blue waves) · **Frost** (frost ferns, snowflakes, navy and ice blue) · **Sky** (fluffy clouds, birds) |
 | 🔵 Indigo | **Deep Ocean** (light rays, bubbles) · **Midnight** (crescent moon, stars) · **Ender** (the End's void, ender particles) |
 | 🟣 Violet | **Galaxy** (nebula, stars) · **Amethyst** (geode facets, crystal clusters) · **Enchanted** (glowing runes) |
 
 ## What each theme changes
 
 - **Every screen**: inventory, chests, furnaces, anvil, smithing table, loom, stonecutter, enchanting table, villagers and more, each with its own themed background. Backgrounds only sit behind panels, never behind slots or text, so items stay easy to read.
-- **Fixed layouts**: several screens in the original pack drew their slots in the wrong place (anvil, grindstone, stonecutter, smithing, loom, cartography, enchanting, blast furnace, smoker). All of them line up with Minecraft's real slots.
+- **Fixed layouts**: several screens in Tide UI Essentials drew their slots in the wrong place (anvil, grindstone, stonecutter, smithing, loom, cartography, enchanting, blast furnace, smoker). All of them line up with Minecraft's real slots.
 - **HUD**: hotbar, hearts, armour bar, XP and jump bar, plus a themed **hunger icon** per theme (flame, magma ball, honeycomb, leaf, snowflake, moon, chorus fruit, ...).
 - **Status hearts stay readable**: absorption, poison and wither hearts always contrast with the theme's own hearts.
 - **Tooltips**: a dark, theme-tinted hover tooltip with a coloured frame.
