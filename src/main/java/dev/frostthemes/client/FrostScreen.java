@@ -123,6 +123,7 @@ public final class FrostScreen extends PanelScreen {
                 y = header(y, "Extras");
                 controls.add(new Toggle("XP number in theme colour", () -> "The level number takes the theme's colour", y, () -> c.xpColor, v -> c.xpColor = v)); y += 31;
                 controls.add(new Toggle("Hide container contents list", () -> "Hides \"1 x Item ... and 18 more\" under shulkers", y, () -> c.hideContainerContents, v -> c.hideContainerContents = v)); y += 31;
+                controls.add(new Toggle("Keep chat above hearts", () -> "Chat moves up for extra hearts and armour", y, () -> c.liftChat, v -> c.liftChat = v)); y += 31;
             }
             case ITEMS -> {
                 if (pickKey != null) {

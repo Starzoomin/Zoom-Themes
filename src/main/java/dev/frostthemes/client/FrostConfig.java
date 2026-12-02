@@ -57,6 +57,8 @@ public final class FrostConfig {
     public boolean xpColor = true;
     /** Hide vanilla's "1 x Item ... and 18 more" list under shulker boxes and other containers. */
     public boolean hideContainerContents = true;
+    /** Move the chat up so absorption hearts and the armour bar never cover it. */
+    public boolean liftChat = true;
 
     // ---- The settings screen itself (Looks page)
     /** UI colour: theme (match the active theme), frost, rose, mint, amber, lavender, coral or mono. */

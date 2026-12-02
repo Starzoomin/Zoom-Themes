@@ -41,6 +41,7 @@ Open **Mod Menu → Frost Themes**: one glass panel with a sidebar.
 - **Parts**: switch any part between *Themed* and *Vanilla*: screen backgrounds, buttons, tooltips, hotbar, hearts, hunger bar, armour bar, XP bar, items. Also:
   - *XP number in theme colour*: on/off
   - *Hide container contents list*: hides the "1 x Item … and 18 more" text under shulker boxes (handy with a shulker preview mod)
+  - *Keep chat above hearts*: the chat moves up when absorption hearts (golden apples, totems) or the armour bar would cover it
 - **Items**: every themed item with the texture it uses right now. Click one to pick its texture from **any** theme, or vanilla, all shown side by side. Mix and match, e.g. Lightning's sword with Fire's mace.
   - *Mace style* and *End crystal style*: **Regular** (soft pastel tones), **Subtle** (close to plain, just a faint tint) or **Vivid** (the theme's rich, full colour)
 - **Presets**: save your whole item setup under a name and load it back with one click.
@@ -63,7 +64,7 @@ All settings live in `config/frost-themes.json`.
 
 ## Installation
 
-1. Download `Frost-Themes-1.2.3.jar` from the [Releases page](../../releases/latest).
+1. Download `Frost-Themes-1.2.4.jar` from the [Releases page](../../releases/latest).
 2. Put it in your `mods` folder with Fabric API.
 3. Start the game, open **Mod Menu → Frost Themes**, and pick a theme.
 
